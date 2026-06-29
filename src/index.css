@@ -1,0 +1,28 @@
+:root {
+  font-family: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, serif;
+  color: #24201b;
+  background:
+    linear-gradient(90deg, rgba(116, 83, 50, 0.05) 1px, transparent 1px),
+    linear-gradient(rgba(255, 245, 230, 0.24) 1px, transparent 1px),
+    #d8c3a5;
+  background-size: 38px 38px, 100% 26px, auto;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+textarea {
+  font: inherit;
+}
